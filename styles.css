@@ -1,0 +1,1910 @@
+
+#Mutebutton, #Mutemusicbutton{
+    z-index: 13;
+}
+
+#pausedGame{
+    z-index: 10;
+    background-size: auto;
+    width: 100%;
+    height: 100vh;
+    display: block;
+    position: absolute;
+    z-index: 12;
+}
+
+body{
+    background-color: black
+}
+
+.arrow{
+    position: fixed;
+    bottom: 0;
+    right: 0; 
+    display: inline-block;
+    font-size: 50px;
+    color: white;
+    font-weight: 900;
+    opacity: 0.6;
+    transition: 0.3s;
+    background-color: black;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+
+.header{
+    text-align: center;
+    font-size: 50px;
+    color: #222222;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#Mutebutton{
+    left: 13%;
+}
+
+#Mutemusicbutton{
+    left: 25%;
+}
+
+#gameOver{
+    color: white
+}
+.arrow:hover {opacity: 1}
+
+#enterButton{
+    text-align: center;
+    font-size: 100px;
+    color: #222222;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 30px;
+}
+
+
+#settingsButton{
+    max-width: 100%;
+    width: 8%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 90%;
+    box-sizing: border-box;
+    z-index: 5;
+}
+
+#settingsButton:hover{
+    background-image: radial-gradient(rgb(0, 0, 0), rgb(63, 46, 46));
+    box-shadow: 15px 15px 15px rgba(0, 0, 0, 0.5);
+    filter:saturate(3);
+}
+
+
+
+/*
+.div {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    margin-top: 300px;
+    max-width: 800px;
+    height: 400px;
+    background-image: linear-gradient(200deg, #BF9896, #986161);
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.8);
+
+}
+    */
+
+/*For images that take up whole background*/
+#load {
+    position:absolute;
+    z-index: 100;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: aliceblue;
+   
+}
+.realImage {
+    background-size: auto;
+    width: 100%;
+    height: 100vh;
+    display: block;
+}
+
+#playButton{
+    top: 55%;
+    right: 32%;
+    max-width: 100%;
+    width: 40%; 
+    height: 13vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#playButton:hover {
+    box-shadow: inset 0 0 0 100px rgba(61, 23, 23, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}
+
+
+#hintButton{
+    top: 32%;
+    left: 81%;
+    max-width: 100%;
+    width: 20%; 
+    height: 17vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#hintButton:hover {
+    box-shadow: inset 0 0 0 100px rgba(50, 14, 14, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}
+
+#goToHintScreen{
+    top: 75%;
+    right: 23%;
+    max-width: 100%;
+    width: 33%; 
+    height: 23vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#goToHintScreen:hover {
+    background-color: rgba(185, 108, 108, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}
+
+#goBackHomeFromHintWarning{
+    top: 75%;
+    right: 51%;
+    max-width: 100%;
+    width: 33%; 
+    height: 23vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#goBackHomeFromHintWarning:hover {
+    background-color: rgba(185, 108, 108, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}
+
+#goBackHomeFromInstruct{
+    top: 5%;
+    right: 1%;
+    max-width: 100%;
+    width: 30%; 
+    height: 15vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#goBackHomeFromInstruct:hover {
+    box-shadow: inset 0 0 0 100px rgba(185, 108, 108, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}
+
+#instructButton{
+    top: 70%;
+    right: 22%;
+    max-width: 100%;
+    width: 40%; 
+    height: 13vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#instructButton:hover {
+    box-shadow: inset 0 0 0 100px rgba(50, 14, 14, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}
+
+
+#goBackHomeFromCredits{
+    top: 5%;
+    right: 1%;
+    max-width: 100%;
+    width: 28%; 
+    height: 15vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+
+#goBackHomeFromCredits:hover {
+    box-shadow: inset 0 0 0 100px rgba(185, 157, 108, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}
+
+
+
+#creditButton{
+    top: 85%;
+    right: 32%;
+    max-width: 100%;
+    width: 40%; 
+    height: 13vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#creditButton:hover {
+    box-shadow: inset 0 0 0 100px rgba(105, 70, 6, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}
+
+#support{
+    top: 47%;
+    left: 69%;
+    max-width: 100%;
+    width: 34%; 
+    height: 23vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#support:hover{
+    background-color: rgb(248, 103, 127);
+    opacity: 30%;
+}
+
+
+#returntogame{
+    z-index: 13;
+    top: 1%;
+    right: 32%;
+    max-width: 100%;
+    width: 40%; 
+    height: 17vh;
+}
+
+#returntogame:hover{
+    opacity: 80%;
+}
+
+#restartGameButton{
+    z-index: 13;
+    top: 19%;
+    right: 32%;
+    max-width: 100%;
+    width: 40%; 
+    height: 17vh;
+}
+
+#restartGameButton:hover{
+    opacity: 80%;
+}
+
+#quitGame{
+    z-index: 13;
+    top: 37%;
+    right: 32%;
+    max-width: 100%;
+    width: 40%; 
+    height: 17vh;
+}
+
+#quitGame:hover{
+    opacity: 80%;
+}
+
+#musicVolButton{
+    z-index: 13;
+    top: 60%;
+    right: 57%;
+    max-width: 100%;
+    width: 10%; 
+    height: 13vh;
+}
+
+#sfxVolButton{
+    z-index: 13;
+    top: 81%;
+    right: 57%;
+    max-width: 100%;
+    width: 10%; 
+    height: 13vh;
+}
+
+#fullscreenButton{
+    z-index: 13;
+    top: 60%;
+    right: 27%;
+    max-width: 100%;
+    width: 25%; 
+    height: 20vh;
+}
+
+#fullscreenButton:hover{
+    opacity:80%;
+}
+
+
+#doubleQuitScreen{
+    z-index: 13;
+    background-size: auto;
+    width: 100%;
+    height: 100vh;
+    display: block;
+    position: absolute;
+
+}
+
+#dontquit{
+    z-index: 13;
+    top: 70%;
+    right: 52%;
+    max-width: 100%;
+    width: 20%; 
+    height: 22vh;
+}
+
+#dontquit:hover{
+    opacity: 80%;
+}
+
+#doQuit{
+    z-index: 13;
+    top: 70%;
+    right: 30%;
+    max-width: 100%;
+    width: 20%; 
+    height: 22vh;
+}
+
+#doQuit:hover{
+    filter:saturate(5);
+}
+
+#restartConfirmation{
+    z-index: 13;
+    background-size: auto;
+    width: 100%;
+    height: 100vh;
+    display: block;
+    position: absolute;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    margin: 0 auto;
+    overflow: hidden;
+    background-size: cover;
+
+}
+
+/*Layering*/
+.test{
+    position: relative;
+    position: fixed;
+   
+}
+
+/*Shot 1 div class*/
+#anothertest{
+    position: relative;
+}
+
+.fadeShot1{
+    animation-name: shot1Fade;
+    animation-duration: 5s; 
+    animation-fill-mode: both;
+}
+
+@keyframes shot1Fade{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+    
+}
+
+
+/*Invisible area that lays over object. When clicked, new shot is shown.*/
+/*This creates the illusion that an object (which is part of the bg) is being clicked*/
+#painting{
+    top: 13%;
+    right: 22%;
+    max-width: 100%;
+    width: 26%; 
+    height: 43vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path:polygon(61% 28%, 100% 0%, 95% 100%, 62% 85%)
+}
+
+#paintingBack{
+    top: 10%;
+    right: 20%;
+}
+
+/*Not visible until clicked*/
+#paintingShot{
+    display: none;
+}
+
+#toolbox{
+    max-width: 100%;
+    width: 8%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 2%;
+    box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.5);
+    background-image: radial-gradient(rgb(236, 224, 224), rgb(63, 46, 46));
+    box-sizing: border-box;
+    z-index: 5;
+}
+
+#tools{
+    z-index: 10;
+    position: fixed;
+}
+/*
+#keyintoolbox, #let1intoolbox, #let2intoolbox, #key2intoolbox,  #let3intoolbox, 
+#broomintoolbox, #saltintoolbox, #let4intoolbox, #finalkeyintoolbox{
+    z-index: 10;
+}
+*/
+#bedroom1door{
+    top: 18%;
+    right: 52%;
+    max-width: 100%;
+    width: 30%; 
+    height: 60vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path: polygon(20% 4%, 74% 9%, 62% 98%, 34% 100%);
+    border: transparent;
+}
+
+#wardrobe{
+    top: 15%;
+    right: 60%;
+    max-width: 100%;
+    width: 40%; 
+    height: 90vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path:polygon(15% 16%, 35% 15%, 49% 30%, 70% 87%, 13% 100%, 0% 30%);
+    border: transparent;
+}
+
+#closet{
+    top: 11%;
+    right: 37%;
+    max-width: 100%;
+    width: 25%; 
+    height: 70vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path:polygon(14% 30%, 90% 20%, 80% 88%, 22% 92%);
+    border: transparent;
+}
+
+#bedroom1Image{
+    cursor: default;
+}
+
+
+#bed1{
+    top:40%;
+    right: 2%;
+    max-width: 100%;
+    width: 60%; 
+    height: 60vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path:polygon(0% 89%, 80% 44%, 100% 100%, 0% 100%);
+    border: transparent;
+}
+
+
+#spookyOverlay{
+    filter: opacity(70%);
+    filter: saturate(1);
+   animation-name: fade;
+   animation-duration: 2s; 
+   animation-fill-mode: both;
+   z-index: 4;
+}
+
+@keyframes fade{
+    from{
+        content-visibility: hidden;
+        opacity: 1;
+    }
+    to{
+        opacity: 0;
+        content-visibility: visible;
+        display: none;
+        visibility: hidden;
+    }
+    
+}
+
+
+#awayFromBed{
+    top: 0%;
+    right: 73%;
+    max-width: 100%;
+    width: 45%; 
+    height: 170vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+
+#awayFromBed2{
+    top: 0%;
+    right: 0%;
+    max-width: 100%;
+    width: 28%; 
+    height: 170vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#key1onbed{
+    max-width: 100%;
+    width: 10%; 
+    height: 10vh;
+    bottom: 20%;
+    left: 50%;
+}
+
+#keyintoolbox{
+    max-width: 100%;
+    width: 5%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 12%;
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+#letter1{
+    max-width: 100%;
+    width: 10%; 
+    height: 10vh;
+    bottom: 30%;
+    left: 35%;
+}
+
+#let1intoolbox{
+    max-width: 100%;
+    width: 5%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 18%;
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+#let1ReadMode{
+    background-size: auto;
+    width: 100%;
+    height: 100vh;
+    display: block;
+    position: absolute;
+    z-index: 11;
+}
+
+#backarrowfirst{
+    z-index:2;
+    max-width: 100%;
+    width: 8%; 
+    height: 10vh;
+    bottom: 50%;
+    left: 3%;
+    box-sizing: border-box;
+}
+
+#exitDoorButton{
+    top: 10%;
+    left: 75%;
+    max-width: 100%;
+    width: 35%; 
+    height: 74vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path: polygon(15% 14%, 67% 5%, 51% 100%, 15% 89%);
+    border: transparent;
+}
+
+#awayFromDoor{
+    top: 0%;
+    right: 65%;
+    max-width: 100%;
+    width: 45%; 
+    height: 170vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+
+#awayFromDoor2{
+    top: 0%;
+    right: 0%;
+    max-width: 100%;
+    width: 28%; 
+    height: 170vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot1{
+    top: 45%;
+    right: 55%;
+    max-width: 100%;
+    width: 9%; 
+    height: 30vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot2{
+    top: 50%;
+    right: 45%;
+    max-width: 100%;
+    width: 7%; 
+    height: 30vh;
+    color: transparent;
+    background-color: transparent;
+    transform: skew(-5deg);
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot3{
+    top: 55%;
+    right: 35%;
+    max-width: 100%;
+    width: 7%; 
+    height: 25vh;
+    color: transparent;
+    background-color: transparent;
+    transform: skew(-5deg);
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot4{
+    top: 55%;
+    right: 26%;
+    max-width: 100%;
+    width: 7%; 
+    height: 30vh;
+    color: transparent;
+    background-color: transparent;
+    transform: skew(-5deg);
+    opacity: 50%;
+    border: transparent;
+}
+
+
+#slot1Nums{
+    top: 42%;
+    right: 53.2%;
+    max-width: 100%;
+    width: 12%; 
+    height: 40vh;
+    transform: skew(-20deg);
+}
+
+#slot2Nums{
+    top: 45%;
+    right: 45%;
+    max-width: 100%;
+    width: 8%; 
+    height: 40vh;
+    transform: skew(-20deg);
+}
+
+#slot3Nums{
+    top: 53%;
+    right: 35%;
+    max-width: 100%;
+    width: 8%; 
+    height: 30vh;
+    transform: skew(-5deg);
+}
+
+#slot4Nums{
+    top: 55%;
+    right: 26%;
+    max-width: 100%;
+    width: 8%; 
+    height: 35vh;
+    transform: skew(-5deg);
+}
+
+#livingRoomDoorButton{
+    top: 15%;
+    right: 65%;
+    max-width: 100%;
+    width:20%; 
+    height: 70vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path: polygon(0% 0%, 97% 0, 100% 95%, 50% 100%);
+    border: transparent;
+}
+
+#puzzle2Enter{
+    top: 82.7%;
+    right: 42.9%;
+    max-width: 100%;
+    width: 10%; 
+    height: 3vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    transform: rotate(18deg);
+    border: transparent;
+}
+
+#backarrowsecond{
+    z-index:2;
+    max-width: 100%;
+    width: 8%; 
+    height: 10vh;
+    bottom: 50%;
+    left: 3%;
+    box-sizing: border-box;
+}
+
+#evilSofa{
+    top: 26%;
+    right: 67%;
+    max-width: 100%;
+    width: 30%; 
+    height: 45vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+
+
+#stairButton{
+    top: 0%;
+    right: 30%;
+    max-width: 100%;
+    width: 28%; 
+    height: 95vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#exitStair{
+    top: 60%;
+    right: 65%;
+    max-width: 100%;
+    width: 50%; 
+    height: 50vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path: polygon(25% 55%, 90% 59%, 75% 90%, 0% 100%);
+    border: transparent;
+}
+
+#closeUpPainting2{
+    top: 10%;
+    right: 38%;
+    max-width: 100%;
+    width: 19%; 
+    height: 37vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#arrowToHallway{
+    top: 14%;
+    right: 5%;
+    max-width: 100%;
+    width: 10%; 
+    height: 28vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#backarrowhall2{
+    z-index:2;
+    max-width: 100%;
+    width: 8%; 
+    height: 10vh;
+    bottom: 40%;
+    left: 3%;
+    box-sizing: border-box;
+}
+
+#bed2door{
+    top: 15%;
+    right: 43%;
+    max-width: 100%;
+    width: 40%; 
+    height: 75vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(0 0, 50% 15%, 45% 80%, 10% 100%);
+    /*clip-path: polygon(38% 100%, 60% 100%, 100% 0, 0 0);*/
+}
+
+#bed2{
+    top: 30%;
+    right: 43%;
+    max-width: 100%;
+    width: 34%; 
+    height: 60vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path: polygon(51% 0%, 100% 80%, 55% 100%, 0% 80%, 0 22%);
+    border: transparent;
+}
+
+#backarrowbed2{
+    z-index:2;
+    max-width: 100%;
+    width: 8%; 
+    height: 10vh;
+    bottom: 50%;
+    left: 3%;
+    box-sizing: border-box;
+}
+
+#coathanger{
+    top: 0%;
+    right: 1%;
+    max-width: 100%;
+    width: 12%; 
+    height: 100vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#dollButton{
+    top: 10%;
+    right: 71%;
+    max-width: 100%;
+    width: 6%; 
+    height: 80vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#arrow2Bedroom{
+    top: 19%;
+    right: 89%;
+    max-width: 100%;
+    width: 8%; 
+    height: 24vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path: polygon(0 0, 64% 17%, 63% 85%, 0 100%);
+    border: transparent;
+}
+
+#exitDoorBedRoom2{
+    top: 20%;
+    right: 25%;
+    max-width: 100%;
+    width: 20%; 
+    height: 60vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#chestClick{
+    top: 51%;
+    right: 31%;
+    max-width: 100%;
+    width: 26%; 
+    height: 20vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#letter2{
+    max-width: 100%;
+    width: 7%; 
+    height: 5vh;
+    bottom: 5%;
+    left: 50%;
+}
+
+#let2intoolbox{
+    max-width: 100%;
+    width: 5%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 24%;
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+#let2ReadMode{
+    background-size: auto;
+    width: 100%;
+    height: 100vh;
+    display: block;
+    position: absolute;
+    z-index: 11;
+}
+
+#enterPuzzle3{
+    max-width: 100%;
+    width: 20%; 
+    height: 10vh;
+    bottom: 21%;
+    left: 40%;
+    cursor: default;
+    
+}
+
+.prevent-select { /*Prevents blue highlighting, which can be a nuisance*/
+    -webkit-user-select: none; /* Safari */
+    -ms-user-select: none; /* IE 10 and IE 11 */
+    user-select: none; /* Standard syntax */
+    -webkit-user-drag: none;
+    -khtml-user-drag: none;
+    -moz-user-drag: none;
+    -o-user-drag: none;
+    cursor: default;
+  }
+
+
+#slot1Puz3{
+    top: 31.5%;
+    right: 66.5%;
+    max-width: 100%;
+    width: 7%; 
+    height: 5vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot1NumsPuz3{
+    max-width: 100%;
+    width: 5%; 
+    height: 20vh;
+    bottom: 37%;
+    left: 28%;
+}
+
+#slot2Puz3{
+    top: 31.5%;
+    right: 58%;
+    max-width: 100%;
+    width: 7%; 
+    height: 5vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot2NumsPuz3{
+    max-width: 100%;
+    width: 5%; 
+    height: 20vh;
+    bottom: 37%;
+    left: 36.5%;
+}
+
+#slot3Puz3{
+    top: 31.5%;
+    right: 50%;
+    max-width: 100%;
+    width: 7%; 
+    height: 5vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot3NumsPuz3{
+    max-width: 100%;
+    width: 5%; 
+    height: 20vh;
+    bottom: 37%;
+    left: 45%;
+}
+
+#slot4Puz3{
+    top: 31.5%;
+    right: 42%;
+    max-width: 100%;
+    width: 7%; 
+    height: 5vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot4NumsPuz3{
+    max-width: 100%;
+    width: 5%; 
+    height: 20vh;
+    bottom: 37%;
+    left: 53.5%;
+}
+
+#slot5Puz3{
+    top: 31.5%;
+    right: 34.5%;
+    max-width: 100%;
+    width: 7%; 
+    height: 5vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot5NumsPuz3{
+    max-width: 100%;
+    width: 5%; 
+    height: 20vh;
+    bottom: 37%;
+    left: 61%;
+}
+
+#slot6Puz3{
+    top: 31.5%;
+    right: 26.5%;
+    max-width: 100%;
+    width: 7%; 
+    height: 5vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#slot6NumsPuz3{
+    max-width: 100%;
+    width: 5%; 
+    height: 20vh;
+    bottom: 37%;
+    left: 67.5%;
+}
+
+#shelfZoom{
+    top: 20%;
+    right: 26%;
+    max-width: 100%;
+    width: 27%; 
+    height: 38vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path: polygon(3% 0, 100% 10%, 90% 100%, 0 85%);
+    border: transparent;
+}
+
+#key2{
+    max-width: 100%;
+    width: 20%; 
+    height: 10vh;
+    bottom: 85%;
+    left: 41%;
+}
+
+#key2intoolbox{
+    max-width: 100%;
+    width: 5%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 30%;
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+#bathroomDoorEnter{
+    top: 13%;
+    left: 76%;
+    max-width: 100%;
+    width: 30%; 
+    height: 100vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    clip-path: polygon(8% 16%, 70% 0, 54% 100%, 0 70%);
+    border: transparent;
+}
+
+#exitBathroom{
+    top: 9%;
+    right: 80%;
+    max-width: 100%;
+    width: 17%; 
+    height: 90vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#painting3{
+    top: 13%;
+    right: 50%;
+    max-width: 100%;
+    width: 17%; 
+    height: 35vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#letter3{
+    max-width: 100%;
+    width: 7%; 
+    height: 5vh;
+    bottom: 50%;
+    left: 65%;
+}
+
+#mirror{
+    top: 1.5%;
+    right: 18%;
+    max-width: 100%;
+    width: 12%; 
+    height: 39vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#evilToiletBowl{
+    top: 37%;
+    left: 28%;
+    max-width: 100%;
+    width: 50%; 
+    height: 50vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: ellipse(17% 10%)
+}
+
+#let3intoolbox{
+    max-width: 100%;
+    width: 5%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 36%;
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+#let3ReadMode{
+    background-size: auto;
+    width: 100%;
+    height: 100vh;
+    display: block;
+    position: absolute;
+    z-index: 11;
+}
+
+#backBathroom{
+    top: 10%;
+    right: 97%;
+    max-width: 100%;
+    width: 4%; 
+    height: 35vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#broomcurtain{
+    top: 0%;
+    right: 0%;
+    max-width: 100%;
+    width: 80%; 
+    height: 110vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#broom{
+    max-width: 100%;
+    width: 10%; 
+    height: 40vh;
+    bottom: 41%;
+    left: 43%;
+}
+
+#broomintoolbox{
+    max-width: 100%;
+    width: 5%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 42%;
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+#webs{
+    top: 0%;
+    right: 0%;
+    max-width: 100%;
+    width: 80%; 
+    height: 30vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(38% 100%, 60% 100%, 100% 0, 0 0);
+}
+
+#evilRug{
+    top: 46%;
+    right: 25%;
+    max-width: 100%;
+    width: 38%; 
+    height: 48vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(55% 25%, 66% 26%, 74% 100%, 0 100%); 
+}
+
+#atticDoor{
+    top: 0%;
+    right: 0%;
+    max-width: 100%;
+    width: 80%; 
+    height: 30vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(38% 100%, 60% 100%, 100% 0, 0 0);
+}
+
+.atticTransition{
+   animation-name: hallFade;
+   animation-duration: 3s; 
+   animation-fill-mode: both;
+}
+
+@keyframes hallFade{
+    from{
+        opacity: 1;
+    }
+    to{
+        opacity: 0;
+        display: none;
+    }
+    
+}
+
+.transitionToAttic{
+    animation-name: atticFade;
+    animation-duration: 3s; 
+    animation-fill-mode: both;
+ }
+ 
+ @keyframes atticFade{
+     from{
+         opacity: 0;
+     }
+     to{
+         opacity: 1;
+     }
+     
+ }
+
+ #atticExit{
+    top: 77%;
+    right: 25%;
+    max-width: 100%;
+    width: 50%; 
+    height: 30vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(20% 0%, 80% 0%, 100% 50%, 0% 50%);
+ }
+
+ #toShot9{
+    top: 13%;
+    left: 86%;
+    max-width: 100%;
+    width: 50%; 
+    height: 40vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(4% 4%, 23% 10%, 22% 54%, 6% 52%);
+ }
+
+ #toShot10{
+    top: 13%;
+    left: 0%;
+    max-width: 100%;
+    width: 50%; 
+    height: 40vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(4% 10%, 23% 4%, 22% 52%, 6% 54%);
+ }
+
+ #leftArrowShot9{
+    top: 28%;
+    left: 0%;
+    max-width: 100%;
+    width: 50%; 
+    height: 40vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(2% 10%, 20% 20%, 20% 85%, 5% 100%);
+ }
+ 
+ #rightArrowShot10{
+    top: 17%;
+    left: 93%;
+    max-width: 100%;
+    width: 20%; 
+    height: 40vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(6% 31%, 20% 20%, 16% 89%, 5% 80%);
+ }
+
+ #dresser{
+    top: 40%;
+    left: 15%;
+    max-width: 100%;
+    width: 60%; 
+    height: 60vh;
+    color: transparent;
+    background-color: transparent;
+    border: transparent;
+    clip-path: polygon(41% 5%, 77% 18%, 70% 82%, 63% 95%, 16% 79%, 20% 20%);
+ }
+
+ #backArrowDresser{
+    z-index:2;
+    max-width: 100%;
+    width: 8%; 
+    height: 10vh;
+    bottom: 50%;
+    left: 3%;
+    box-sizing: border-box;
+ }
+
+ .drawer{
+    max-width: 100%;
+    width: 14%; 
+    height: 10vh;
+    color: transparent;
+    background-color: transparent;
+    border: transparent;
+    border: solid;
+    cursor: default;
+ }
+
+ #by1{
+    top: 13%;
+    right: 80%;
+    width: 10%; 
+    height: 13vh;
+    
+ }
+
+ #d3by4{
+    top: 40%;
+    right: 53%;
+    width: 10%; 
+    height: 13vh;
+ }
+
+ #d6by5{
+    top: 28%;
+    right: 10%;
+    width: 10%; 
+ }
+
+ #d4by3{
+    top: 52%;
+    right: 39%;
+    width: 10%; 
+    height: 13vh;
+ }
+
+ #d5by1{
+    top: 78%;
+    right: 25%;
+    width: 10%; 
+    height: 13vh;
+ }
+
+ #d3by2{
+    top: 65%;
+    right: 51%;
+    width: 10%; 
+    height: 13vh;
+ }
+
+ #d5by4{
+    top: 39%;
+    right: 25%;
+    width: 10%; 
+    height: 13vh;
+ }
+
+ #d1by3{
+    top: 53%;
+    right: 75%;
+    width: 10%; 
+    height: 13vh;
+ }
+
+
+ #rightDrawer{
+    top: 28%;
+    right: 65%;
+    
+ }
+
+ #symPlace1{
+    top: 48%;
+    right: 72%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace2{
+    top: 48%;
+    right: 62%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace3{
+    top: 65%;
+    right: 72%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace4{
+    top: 65%;
+    right: 62%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace5{
+    top: 48%;
+    right: 52%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace6{
+    top: 48%;
+    right: 42%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace7{
+    top: 65%;
+    right: 52%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace8{
+    top: 65%;
+    right: 42%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace9{
+    top: 48%;
+    right: 32%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace10{
+    top: 48%;
+    right: 22%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace11{
+    top: 65%;
+    right: 32%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+ #symPlace12{
+    top: 65%;
+    right: 22%;
+    width: 7%; 
+    height: 10vh;
+ }
+
+#puzzle7EnterButton{
+    top: 81%;
+    right: 45%;
+    max-width: 100%;
+    width: 12%; 
+    height: 7vh;
+    color: transparent;
+    background-color: black;
+    opacity: 50%;
+    border: transparent;
+}
+
+
+#salt{
+    top: 40%;
+    right: 30%;
+    width: 13%; 
+    height: 30vh;
+}
+
+#letter4{
+    top: 35%;
+    right: 45%;
+    width: 30%; 
+    height: 40vh;
+}
+
+#saltintoolbox{
+    max-width: 100%;
+    width: 5%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 48%; /*6 percent increments*/
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+#let4intoolbox{
+    max-width: 100%;
+    width: 5%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 54%; 
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+#let4ReadMode{
+    background-size: auto;
+    width: 100%;
+    height: 100vh;
+    display: block;
+    position: absolute;
+    z-index: 11;
+}
+
+#atticMonster{
+    top: 27%;
+    left: 38%;
+    max-width: 100%;
+    width: 30%; 
+    height: 70vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: ellipse(17% 10%)
+}
+
+#evilBed{
+    top: 35%;
+    right: 48%;
+    max-width: 100%;
+    width: 46%; 
+    height: 50vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(25% 27%, 83% 49%, 82% 100%, 0 100%, 0% 38%);
+}
+
+#demonCurtain{
+    top: 5%;
+    right: 2%;
+    max-width: 100%;
+    width: 50%; 
+    height: 100vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    clip-path: polygon(48% 0, 81% 0, 100% 100%, 11% 100%);
+}
+
+#diaRiddle{
+    background-size: auto;
+    width: 100%;
+    height: 100vh;
+    display: block;
+    position: absolute;
+}
+
+#textbox{
+    top: 88%;
+    right: 63%;
+    position: fixed;
+    background-color: rgb(175, 165, 152);
+    max-width: 100%;
+    height: 3vh;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    .bl-input * {
+        font-size: 2em;
+      }
+}
+
+#enterRiddle{
+    top: 93%;
+    right: 64%;
+    position: fixed;
+    font-size: 1em;
+    max-width: 100%;
+    width: fit-content;
+    height: 4vh;
+    background-color: #191818;
+    color: aliceblue;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+#textbox, #enterRiddle{
+    z-index: 10;
+}
+
+#finalKey{
+    max-width: 100%;
+    width: 10%; 
+    height: 10vh;
+    bottom: 10%;
+    left: 41%;
+}
+
+#finalkeyintoolbox{
+    max-width: 100%;
+    width: 5%; 
+    height: 10vh;
+    bottom: 2%;
+    left: 60%; 
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+#theExitDoor{
+    top: 5%;
+    right: 29%;
+    max-width: 100%;
+    width: 35%; 
+    height: 90vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#dollButton2{
+    top: 7%;
+    right: 14%;
+    max-width: 100%;
+    width: 10%; 
+    height: 95vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#homeAfterEnd{
+    top: 79%;
+    right: 30%;
+    max-width: 100%;
+    width: 35%; 
+    height: 10vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+}
+
+#supportEnd{
+    top: 73%;
+    right: 51%;
+    max-width: 100%;
+    width: 45%; 
+    height: 18vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#supportEnd:hover {
+    box-shadow: inset 0 0 0 100px rgba(192, 167, 255, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}
+
+#homeAfterWin{
+    top: 75%;
+    right: 6%;
+    max-width: 100%;
+    width: 45%; 
+    height: 16vh;
+    color: transparent;
+    background-color: transparent;
+    opacity: 50%;
+    border: transparent;
+    border-width: 5px;
+    box-sizing: border-box;
+    border-style: solid;
+    clip-path: ellipse(40% 40%);
+}
+
+#homeAfterWin:hover {
+    box-shadow: inset 0 0 0 100px rgba(167, 190, 255, 0.3);
+    opacity: 50%;
+    filter:contrast(10);
+    filter:saturate(5);
+}

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+
+<body>
+    <script src="javascript.js"></script>
+    <main>
+         <!--Endscreen when you fail-->
+        
+         <!--Screens, like homescreen and the like-->
+        
+         <div id="load"> 
+            <h1>LOADING</h1>
+
+         </div>
+        <div id="screens">
+            <div id="home" class="prevent-select"> 
+              <img id="homescreen" class="realImage" src="Home_Screen 6102025.png">
+              <img id="instructions" alt="Are you an ace at brain games? Do you love tackling 
+              tough puzzles, from the initial confusion to that aha moment 
+              when you finally have the solution?
+              If so, this game is perfect for you. If not, don't worry! With some patience, a pencil
+              and paper, trial and error, and even the internet (yes, feel free to look things up
+              it's completely allowed, and may even be necessary!) you can crack some codes and have a 
+              great time!
+              This game is point and click. Simply click around for clues, tools, and puzzles.
+              Note: this game contains some disturbing imagery (blood, monsters, etc) and may not be suitable 
+              for all audiences
+              Have fun, and good luck!"   draggable="false" style="display:none" class="realImage"  src="newInstructions.png">
+              <img id="creditsScreen" alt="Credits. Created by CD. SFX: @soundfx6482 @touchofsound1370
+              @CreatorAssets on YouTube + YouTube audio library. Music: Frightmare - Jimena Contreras Drizzle to Downpour
+              Silent Partner Big River - Telecasted" style="display:none"  draggable="false" class="realImage"  src="creditScreen.png">
+              <img id="warningHintScreen" alt="Spoiler" draggable="false" style="display:none" class="realImage" src="hint warning screen.png">
+              <img id="hintScreen" alt="Hints" style="display:none" draggable="false"  class="realImage" src="Hint screen.png">
+              <input type="button" class="test" id="playButton" onclick="playGame()">
+              <input type="button" class="test"  style="display:none" id="goBackHomeFromInstruct" onclick="backFromInstruct()">
+              <input type="button" class="test"  style="display:none" id="goBackHomeFromCredits" onclick="backFromInstruct()">
+              <input type="button" class="test"  style="display:none" id="goBackHomeFromHintWarning" onclick="backFromInstruct()">
+              <input type="button" class="test"  style="display:none" id="goToHintScreen" onclick="enterHintScreen()">
+              <input type="button" class="test" id="instructButton" onclick="openInstructions()">
+              <input type="button" class="test"  id="creditButton" onclick="enterCredits()">
+              <input type="button" class="test"  id="hintButton" onclick="enterHintWarning()">
+              <input type="button" class="test"  style="display:none" id="backFromCredits" onclick="backFromInstruct()">
+              <input type="button" class="test" id="support" onclick="goToSupport()">
+            </div>
+
+        </div>
+
+
+        
+        <div id="endscreen"  style="display:none"  class="prevent-select" >
+            <img id="giftDemon" alt="GAME OVER You know what they say - never look a gift demon in the mouth!" class="realImage" draggable="false"  style="display:none" src="newGiftDemon.png">
+            <img id="endscreen1" alt="GAME OVER Better luck next time!" class="realImage"  draggable="false" style="display:none" src="newendscreen1.png">
+            <img id="endscreen2" alt="GAME OVER A word to the wise: don't get trapped in a demon house" class="realImage"  draggable="false" style="display:none" src="newEndScreen2.png">
+            <img id="endscreen3" alt="GAME OVER Pro tip: Poking demons repeatedly is a bad idea" class="realImage" draggable="false"  style="display:none" src="newEndScreen3.png">
+            <img id="endscreen4" alt="GAME OVER Look on the bright side...actually, there is none. You messed up big time!" class="realImage" draggable="false"  style="display:none" src="newEndScreen4.png">
+            <img id="endscreendontopen" alt="GAME OVER Fun Fact: The DO NOT OPEN was a hint." class="realImage" draggable="false" style="display:none" src="newDoNotOpen.png">
+            <input type="button" class="test" alt="Go home" id="homeAfterEnd" onclick="quitAfterLosingorWinning()">
+        </div>
+
+        <div id="winscreen" style="display:none"  class="prevent-select">
+            <img id="win" alt="YOU ESCAPED!" class="realImage" draggable="false" src="winscreen.png">
+            <input type="button" id="homeAfterWin" class="test" onclick="quitAfterLosingorWinning()">
+            <input type="button" id="supportEnd" class="test" onclick="goToSupport()">
+        </div>
+
+        <!--This hold everything together-->
+        <div id="gameEntirety"  style="display:none" class="prevent-select">
+        <img id="settingsButton" class="test" onclick="openSettings()" src="settings logo.png">
+        <div id="settings" style="display:none">
+            <img class="test" id="returntogame" alt="Resume" draggable="false" onclick="returnToGame()" src="resumeButton.png">
+            <img class="test" id="restartGameButton" alt="Save quit" draggable="false" onclick="quitScreen()" src="savequit.png">
+            <img class="test" id="quitGame" alt="Quit" draggable="false" onclick="hardQuitScreen()" src="quitButton.png">
+            <img class="test" id="pausedGame" draggable="false" src="realPauseScreen.png">
+            <img class="test" id="musicVolButton" draggable="false" src="music button.png" onclick="muteorunmutemusic()">
+            <img class="test" id="sfxVolButton" draggable="false" src="sfx button.png" onclick="muteorunmuteSFX()">
+            <img class="test" id="fullscreenButton" draggable="false" src="fullscreenButton.png" onclick="fullscreen()">
+            <!--<img class="test" id="Mutebutton" src = "sfx button.png" onclick="muteorunmuteSFX()">-->
+            
+            <!--For testing, the fullscreen button will allow you to open the website in full screen
+            <button class="test" id="Mutemusicbutton" onclick="muteorunmutemusic()">Mute music</button>
+            However, for the finished product, the game will open in full screen automatically just by clicking start game.
+            User will have the option to escape using the esc key.-->
+            
+            </div>
+        <div id="specialQuitScreen" style="display:none" >
+            <img class="test" draggable="false" id="doubleQuitScreen" src="warningQuit.png">
+            <img class="test" draggable="false" alt="don't quit" id="dontquit" src="dontQuit.png" onclick="openSettings()">
+            <img class="test" draggable="false" alt="do quit" id="doQuit" src="yesQuit.png" onclick="quitGame()">
+        </div>
+        <div id="specialRestartScreen" style="display:none" >
+            <img class="test" draggable="false" id="restartConfirmation"  src="newHardQuitScreen.png">
+            <img class="test" draggable="false" alt="don't quit" id="dontquit" src="dontQuit.png" onclick="openSettings()">
+            <img class="test" draggable="false" alt="do quit" id="doQuit" src="yesQuit.png" onclick="quitAfterLosingorWinning()">
+        </div>
+           
+        <!--Spookyoverlay -->
+        <img class="realImage test" draggable="false" id="spookyOverlay" src="cursedobjectoverlay.png" style="display: none">
+        
+        
+        <!--This is for the toolbox-->
+        <img class="test" id="toolbox" src="toolbox.png" onclick="showtools()">
+        <div id="tools" style="display:none">
+            <img class="test" draggable="false" id="keyintoolbox" alt="key" style="display:none" src="KEY1.png" onclick="selectKey()">
+            <img class="test" draggable="false" id="let1intoolbox" alt="letter" style="display:none" src="LETTER1.png" onclick="selectLetter1()">
+            <img class="test" draggable="false" id="let2intoolbox" alt="letter" style="display:none" src="letter2onfloor.png" onclick="selectLetter2()">
+            <img class="test" draggable="false" id="key2intoolbox" alt="key" style="display:none" src="key2.png" onclick="selectKey2()">
+            <img class="test" draggable="false" id="let3intoolbox" alt="letter" style="display:none" src="letter3.png" onclick="selectLetter3()">
+            <img class="test" draggable="false" id="broomintoolbox"  alt="broom" style="display:none" src="broom.png" onclick="selectBroom()">
+            <img class="test" draggable="false" id="saltintoolbox"  alt="salt" style="display:none" src="salt.png" onclick="selectSalt()">
+            <img class="test" draggable="false" id="let4intoolbox" alt="letter" style="display:none" src="letter4.png" onclick="selectLetter4()">
+            <img class="test" draggable="false" id="finalkeyintoolbox" alt="key" style="display:none"src="finalKeyOfficial.png" onclick="selectFinalKey()">
+
+        </div>
+        <!--Reginald's letters-->
+        <div id="letterMode" style="display:none">
+            <img id="let1ReadMode" draggable="false" class='test' alt="To whom it may concern -You dont 
+            remember how you got here because you were taken. As long as you are in this house, 
+            you are in danger. It is imperative that you escape, but be cautious. 
+            This house is filled with cursed objects - these can be drawers, doors, etc. 
+            If you touch a cursed object, you will see a flash of red. 
+            Touch it two more times and you are dead. 
+            There is an evil presence in this house that wishes you harm. It 
+            reaches you through the cursed objects.
+            Sincerely, 
+            Reginald
+            "style="display:none" draggable="false" src="letter1updatd.png" onclick="selectLetter1()">
+            <img id="let2ReadMode" alt="To whom it may concern, 
+            You are making progress. That is good. But you mustnt let your guard down. It is extremely important that you stay vigilant. The presence has taken many people. You are not the only one. It brought you here for the sole purpose of killing you. 
+            I know very little of this entity, though from the books Ive read, I believe it is named Dialyma. You will see its face throughout the house. I hope that I myself may escape. But I can feel it closing in on me. 
+            Sincerely, 
+            Reginald
+            " draggable="false" class='test' style="display:none" src="zoomedinletter2.png" onclick="selectLetter2()">
+            <img id="let3ReadMode" alt="
+            To whom it may concern, 
+            The next and final room you will enter is the most dangerous.  It is Dialymas stronghold. It has many cursed objects, yet I believe it is the only place in the house where the key may be found. I am trying to figure it out myself. I think I may be free soon. 
+            Sincerely, 
+            Reginald 
+            " draggable="false" class='test' style="display:none" src="letter3readmodeupdated.png" onclick="selectLetter3()">
+            <img id="let4ReadMode" alt="HE IS THE KEY. I FAILED. I WILL NEVER ESCAPE." draggable="false" lass='test' style="display:none" src="letter4ViewMode.png" onclick="selectLetter4()">
+        </div>
+
+        <!--Shot 10-->
+        <div id="shot10" style="display:none">
+            <img class="test" draggable="false" id="finalKey" style="display:none" src="finalKeyOfficial.png" onclick="takeFinalKey()">
+            <img class="realImage" draggable="false" id="mainShot10"  src="atticakaShot10.png">
+            <img class="realImage" draggable="false" id="openCurtain" style="display:none" src="openCurtainNoDemon.png">
+            <img class="realImage"draggable="false" id="monsterShot" style="display:none" src="shot10Cursed.png">
+            <input type="button" class="test" id="rightArrowShot10" onclick="returnShot8()">
+            <input type="button" class="test" id="atticMonster" onclick="atticCurse()">
+            <input type="button" class="test" id="evilBed" onclick="evilBedCurse()">
+            <input type="button" class="test" id="demonCurtain" onclick="revealDialyma()">
+        </div>
+        <!---->
+
+        <!--Shots within Shot 10-->
+        <!--Demon Shot-->
+        <div id="dialymaShot" style="display:none">
+            <img class = "realImage" draggable="false" id="dialymaReveal" src="shot10withDemon.png">
+          <!--RiddleShot-->  
+            <div id="riddleShot" style="display:none">
+            <input type="text" id="textbox">
+            <button type="button" class="test" id="enterRiddle" onclick="checkRiddle()">ENTER ANSWER</button>
+            <img class="test" draggable="false" id="diaRiddle" src="riddleDia.png">
+            </div>
+            <!---->
+            <img class = "realImage" style="display:none" loop count = 1 id="diaShot" src="dialymaShot.png">
+        </div>
+        <!---->
+
+        <!--Endscreen-->
+        <div id="shotIfYouFail">
+        <img class="realImage" draggable="false" style="display:none" id="overlayDemon" src="demonOverlayHighQuality.gif">
+        <img class="realImage" draggable="false" style="display:none" id="smileDemon" src="demonSmileGifQuality.gif">
+        <img class="realImage" draggable="false" style="display:none" id="evilSmile" src="evilSmile.png">
+        <img class="realImage" draggable="false" style="display:none" id="endDemon" src="finalDemonScreen.png">
+        </div>
+
+        <!--If you win!-->
+        <div>
+            <img class="realImage" draggable="false" style="display:none;" id="eyeImage" src="demonWithEyeShot.png">
+            <img class="realImage" draggable="false" style="display:none" id="demonKey" src="dialymaKey.png">
+        </div>
+        <!---->
+
+        <!--Shot 9 - Attic Room with Dresser Puzzle-->
+        <div id="shot9" class="prevent-select" style="display:none">
+            <img class="realImage" draggable="false" src="atticakaShot9.png">
+            <input type="button" class="test" id="leftArrowShot9" onclick="returnShot8()">
+            <input type="button" class="test" id="dresser" onclick="dresserZoom()">
+        </div>
+        <!---->
+
+        <!--Shots within Shot 9-->
+        <!--Dresser up Close-->
+        <div id="dresserShot" style="display:none" >
+            <img class="realImage" draggable="false" id="dresserDefault" draggable="false" src="dresser.png">
+            <img class="realImage" draggable="false"  id="dresserOpen" draggable="false" style="display:none" src="dresserwithopendrawer.png">
+            <img class="test" draggable="false" id="backArrowDresser" src="back arrow.png" onclick="enterShot9()">
+            <input type="button" class="test drawer" id="by1" onclick="cursedDrawer1()">
+            <input type="button" class="test drawer" id="d3by4" onclick="cursedDrawer2()">
+            <input type="button" class="test drawer" id="d6by5" onclick="cursedDrawer3()">
+            <input type="button" class="test drawer" id="d4by3" onclick="cursedDrawer4()">
+            <input type="button" class="test drawer" id="d5by1" onclick="cursedDrawer5()">
+            <input type="button" class="test drawer" id="d3by2" onclick="cursedDrawer6()">
+            <input type="button" class="test drawer" id="d5by4" onclick="cursedDrawer7()">
+            <input type="button" class="test drawer" id="d1by3" onclick="cursedDrawer8()">
+            <input type="button" class="test drawer" id="rightDrawer" onclick="rightDrawer()">
+        </div>
+
+        <!--Chest (Puzzle 7)-->
+        <div id="puzzle7Shot" style="display:none">
+            <img class="realImage" id="chest" src="chestPuzzle7New.png">
+            <img class="test" draggable="false" id="backArrowDresser" src="back arrow.png" onclick="enterShot9()">
+            <img class="test" draggable="false" id="symPlace1" src = "Symbols-11.png" onclick="changeSymbol1()">
+            <img class="test" draggable="false" id="symPlace2" src = "Symbols-11.png" onclick="changeSymbol2()">
+            <img class="test" draggable="false" id="symPlace3" src = "Symbols-11.png" onclick="changeSymbol3()">
+            <img class="test" draggable="false" id="symPlace4" src = "Symbols-11.png" onclick="changeSymbol4()">
+            <img class="test" draggable="false" id="symPlace5" src = "Symbols-11.png" onclick="changeSymbol5()">
+            <img class="test" draggable="false" id="symPlace6" src = "Symbols-11.png" onclick="changeSymbol6()">
+            <img class="test" draggable="false" id="symPlace7" src = "Symbols-11.png" onclick="changeSymbol7()">
+            <img class="test" draggable="false" id="symPlace8" src = "Symbols-11.png" onclick="changeSymbol8()">
+            <img class="test" draggable="false" id="symPlace9" src = "Symbols-11.png" onclick="changeSymbol9()">
+            <img class="test" draggable="false" id="symPlace10" src = "Symbols-11.png" onclick="changeSymbol10()">
+            <img class="test" draggable="false" id="symPlace11" src = "Symbols-11.png" onclick="changeSymbol11()">
+            <img class="test" draggable="false" id="symPlace12" src = "Symbols-11.png" onclick="changeSymbol12()">
+            <input type="button" class="test" id="puzzle7EnterButton" onclick="checkPuzzle7()">
+        </div>
+        <!---->
+
+        <!--Inside Chest-->
+        <div id="insideChestShot" style="display:none">
+            <img class="realImage" draggable="false" id="chestOpen" src="insideChest.png">
+            <img class="test" draggable="false" id="salt" src="salt.png" onclick="takeSalt()">
+            <img class="test" draggable="false" id="letter4" src="letter4.png" onclick="takeLetter4()">
+            <img class="test" draggable="false" id="backArrowDresser" src="back arrow.png" onclick="enterShot9()">
+        </div> 
+
+        <!--Shot 8 - Attic Entrance-->
+        <div id="shot8" style="display:none" class="transitionToAttic"> 
+            <img class="realImage" draggable="false" id="atticEntrance" src="atticEntrance.png">
+            <input type="button" class="test" id="atticExit" onclick="returnShot5()">
+            <input type="button" class="test" id="toShot10" onclick="enterShot10()">
+            <input type="button" class="test" id="toShot9" onclick="enterShot9()">
+        </div>
+        <!--Shot 7 (Bathroom)-->
+        <div id = "shot7"  style="display:none">
+            <img class="realImage" draggable="false" id="bathroomBackground" src="newBathroomNoMirror.png">
+            <input type="button" class="test" id="exitBathroom" onclick="returnShot5()">
+            <input type="button" class="test" id="painting3" onclick="painting3Zoom()">
+            <input type="button" class="test" id="mirror" onclick="openMirror()">
+            <input type="button" class="test" id="evilToiletBowl" onclick="cursedToilet()">
+            <img type = "button" draggable="false" class="test" id="letter3" style="display:none" src="letter3.png" onclick="takeLetter3()">
+        </div>
+        <!---->
+
+        <!--Shots within Bathroom-->
+        <!--Painting Shot-->
+        <div id="paintingShot3" style="display:none">
+            <img class="realImage" draggable="false" src="anotherpainting3shot.png" onclick="returnShot7()">
+        </div>
+        <!---->
+
+        <!--Bathtub-->
+        <div id="bathroomCorner" style="display:none">
+            <img class="test" draggable="false" id="broom" style="display:none" src="broom.png" onclick="takeBroom()">
+            <img class="realImage" draggable="false" id="bathroomCornerImage" src="bathroomBathtubCorner.png">
+            <img class="realImage" draggable="false" id="bathroomCornerOpen" style="display: none" src="bathtubOpenCurtain.png">
+            <input type="button" class="test" id="backBathroom" onclick="returnShot7()">
+            <input type="button" class="test" id="broomcurtain" onclick="openbroomcurtain()">
+
+        </div>
+        <!---->
+
+        <!--Shot 6 (Bedroom #2)-->
+        <div id = "shot6" style="display:none">
+            <img class="realImage" draggable="false" id="bedNoDemon" src="bedroom2shot.png">
+            <img class="realImage" draggable="false" id="bedWithDemon" style="display:none" src="bedroom2DemonAppearance.png">
+            <input type="button" class="test"  style="display:none" id="dollButton2" onclick="demonDeath2()">
+            <input type="button" class="test" id="bed2" onclick="bed2Closeup()">
+            <input type="button" class="test" id="coathanger" onclick="enterCornerShotBed2()">
+            <input type="button" class="test" id="shelfZoom" onclick="zoomShelf()">
+        </div>
+        <!---->
+
+        <!--Shots within shot 6-->
+        <!--Bookshelf-->
+          <div id="bookShelfShot" style="display:none">
+            <img class="realImage" draggable="false" src="shelfShot.png" onclick="returnShot6()">
+        </div>
+        <!---->
+        
+        <!--Bed Zoom-->
+        <div id = "bedZoom2" style="display:none">
+            <img class="realImage" draggable="false" src="closeupbed2.png">
+            <img class="test"draggable="false"  id="backarrowbed2" src="back arrow.png" onclick="returnShot6()">
+            <input type="button" class="test" id="chestClick" onclick="zoomChest()">
+        </div>
+        <!---->
+
+        <!--Chest up Close-->
+        <div id = "chestUpClose" style="display:none">
+            <img class="realImage"draggable="false" id="zoomedInChest" src="zoomedInChest.png">
+            <img class="test" draggable="false"id="backarrowbed2" src="back arrow.png" onclick="returnShot6()">
+            
+            <input type="button" class="test" id="slot1Puz3" onclick="incPuzzle3Slot1()">
+            <img class="test" draggable="false" id="slot1NumsPuz3" src="Number_Only_Not_Button!.png">
+            
+            <input type="button" class="test" id="slot2Puz3" onclick="incPuzzle3Slot2()">
+            <img class="test" draggable="false" id="slot2NumsPuz3" src="Number_Only_Not_Button!.png">
+            
+            <input type="button" class="test" id="slot3Puz3" onclick="incPuzzle3Slot3()">
+            <img class="test" draggable="false" id="slot3NumsPuz3" src="Number_Only_Not_Button!.png">
+
+            <input type="button" class="test" id="slot4Puz3" onclick="incPuzzle3Slot4()">
+            <img class="test"draggable="false"  id="slot4NumsPuz3" src="Number_Only_Not_Button!.png">
+
+            <input type="button" class="test" id="slot5Puz3" onclick="incPuzzle3Slot5()">
+            <img class="test" draggable="false" id="slot5NumsPuz3" src="Number_Only_Not_Button!.png">
+
+            <input type="button" class="test" id="slot6Puz3" onclick="incPuzzle3Slot6()">
+            <img class="test" draggable="false" id="slot6NumsPuz3" src="Number_Only_Not_Button!.png">
+            
+            <img class="test" id="enterPuzzle3" src="enterButtonPuzzle3.png" onclick="enterPuzzle3()">
+            <img class="test" draggable="false" id="key2" style="display:none" src="key2.png" onclick="takeKey2()">
+        </div>
+        <!---->
+
+        <!--Corner Shot-->
+        <div id = "cornerShot" style="display:none">
+            <img class="realImage" draggable="false" id="cornerShotBed" src="cornerShotBedroom.png">
+            <img class="realImage"draggable="false" id="cornerShotNoDem"  style="display:none" src="bed2CornerNoDemon.png">
+            <input type="button" class="test" id="dollButton" onclick="demonDeath()">
+            <input type="button" class="test" id="arrow2Bedroom" onclick="returnShot6()">
+            <input type="button" class="test" id="exitDoorBedRoom2" onclick="returnShot5()">
+            <img class="test" id="letter2" src="letter2onfloor.png" onclick="takeLetter2()">
+        </div>
+        
+        <!--Shot 5 (Hallway #2)-->
+        <div id = "shot5" style="display:none">
+            <img class="realImage" draggable="false" id="hallWithWebs" src="hallway2.png">
+            <img class="realImage" draggable="false" id="hallNoWebs" style="display:none" src="hallwayNoWebs.png">
+            <img class="realImage" draggable="false" id="hallStairs" style="display:none" src="hallwayStairShot.png">
+            <input type="button" class="test" id="webs" onclick="clearWebs()">
+            <input type="button" class="test" id="evilRug" onclick="cursedRug()">
+            <input type="button" class="test" style="display:none" id="atticDoor" onclick="enterAttic()">
+            <img class="test" draggable="false" id="backarrowhall2" src="back arrow.png" onclick="returnToShot4()">
+            <input type="button" class="test" id="bed2door" onclick="enterBedroom2()">
+            <input type="button" class="test" id="bathroomDoorEnter" onclick="enterBathroom()">
+        </div>
+        <!---->
+
+        
+        <!--Shot 4 (Landing)-->
+        <div id = "shot4" style="display:none">
+            <img class="realImage" draggable="false" src="landing.png">
+            <input type="button" class="test" id="exitStair" onclick="returnToShot3()">
+            <input type="button" class="test" id="closeUpPainting2" onclick="painting2Zoom()">
+            <input type="button" class="test" id="arrowToHallway" onclick="enterShot5()">
+        </div>
+        <!---->
+
+        <!--Shots within shot 4-->
+        <div style="display:none" id="paintingShot2Landing">
+            <img class="realImage" draggable="false" src="paintingshot2.png" onclick="returnToShot4()">
+        </div>
+
+        <!--Shot 3 (Living Room)-->
+        <div id = "shot3"  style="display:none">
+            <img class="realImage" draggable="false" src="livingRoom.png">
+            <img class="test" draggable="false" id="backarrowsecond" src="back arrow.png" onclick="returnShot2()">
+            <input type="button" class="test" id="stairButton" onclick="enterShot4()">
+            <input type="button" class="test" id="evilSofa" onclick="cursedCouch()">
+        </div>
+        
+        <!--Shot 2 (First Hallway)-->
+        <div id = "shot2" style="display:none" >
+            <img class="realImage" draggable="false" src="hallway1shot.png">
+            <img class="test" draggable="false" id="backarrowfirst" src="back arrow.png" onclick="returnToShot1()">
+            <input type="button" class="test" id="exitDoorButton" onclick="showExitShot()">
+            <input type="button" class="test" id="livingRoomDoorButton" onclick="showLock1()">
+        </div>
+        <!--Exit door shot-->
+        <div id="exitShot" style="display:none">
+            <img class="realImage" draggable="false" id="exitDoor" src="EXITDOOR.png">
+            <input type="button" class="test" id="awayFromDoor" onclick="returnShot2()">
+            <input type="button" class="test" id="awayFromDoor2" onclick="returnShot2()">
+            <input type="button" class="test" id="theExitDoor" onclick="escape()">
+            <img class="realImage" draggable="false" style="display:none" id="escaped" src="exitWin.png">
+        </div>
+        <!--Living room door lock shot. Add style display none after testing-->
+        <div id="closeUpLock" style="display:none">
+            <img class="test" draggable="false" id="slot1Nums" src="Slot_1-1.png">
+            <input type="button" id="slot1" class="test" onclick="incLock()">
+            <img class="test" draggable="false" id="slot2Nums" src="Slot_2-1.png">
+            <input type="button" id="slot2" class="test" onclick="incLock2()">
+            <img class="test" draggable="false" id="slot3Nums" src="Slot_3-1.png">
+            <input type="button" id="slot3" class="test" onclick="incLock3()">
+            <img class="test" draggable="false"  id="slot4Nums" src="Slot_4-1.png">
+            <input type="button" id="slot4" class="test" onclick="incLock4()">
+            <img class="test" draggable="false" id="backarrowsecond" src="back arrow.png" onclick="returnShot2()">
+            <img class="realImage" draggable="false" src="upcloselock2.png">
+            <input type="button" id="puzzle2Enter" class="test" onclick="checkPuz2()">
+        </div>
+        <!---->
+
+        <!--Shot 1 (First Bedroom)-->
+        <div id="shot1" class="fadeShot1">
+            <input type="button" id="painting" class="test" onclick="imageAppear()">
+            <input type="button" id="bedroom1door" class="test" onclick="enterShot2()">
+            <input type="button" id="wardrobe" class="test" onclick="openWardrobe()">
+            <input type="button" id="closet" class="test" onclick="cursedObject()">
+            <input type="button" id="bed1" class="test" onclick="bedShot1()">
+            <img class="realImage" draggable="false" id="bedroom1Image" src="Room 1 (bedroom 1 shot).png">
+        </div>
+        
+        <!--These are for shots within shot one-->
+         <div id="paintingShot"  style="display:none">
+            <img class="realImage" draggable="false" id="zoomPainting" onclick="returnShot1()" src="Room 1 Painting Shot1.png">
+        </div>
+        <div id="bed1Shot" style="display:none">
+            <img class="realImage" draggable="false" id="coveredBed" onclick="removeSheets()" src="COVEREDBED1.png">
+        </div>
+        <div id="bed1ShotUncovered" style="display:none">
+            <img class="realImage" draggable="false" id="uncoveredBed"  src="UNCOVEREDBED1.png">
+            <input type="button" class="test" id="awayFromBed" onclick="returnShot1()">
+            <input type="button" class="test" id="awayFromBed2" onclick="returnShot1()">
+            <img class="test" draggable="false"  id="key1onbed" src="KEY1.png" onclick="takeKey1()">
+            <img class="test"   draggable="false"id="letter1" src="LETTER1.png" onclick="takeLetter1()">
+        </div>
+        <div id="innerWardrobeShot" style="display:none">
+            <img class ="realImage"  draggable="false" id="innerwardrobepic" src="inside wardrobe.png" onclick="returnShot1()">
+        </div>
+
+        <!--End of shot 1 and including shots-->
+
+    </div>
+
+<!--You will be creating individual images on individual layers! 
+ - Crop them in procreate
+ - Add image here with class test and a unique id for responsiveness
+ - In JavaScript, on click, make the shot with all the elements in it disappear by making the div id disappear, then make new shot appear. -->
+
+<!--Below here is audio-->
+<!--SFX-->
+    <div id = "allSFX">
+        <audio id="click" class="sfx" src="object click.mp3"></audio>
+        <audio id="lockedSound" class="sfx" src="Locked Door Sfx 1.mp3"></audio>
+        <audio id="doorCreakingOpen" class="sfx" src="doorCreakingOpenedited.mp3"></audio>
+        <audio id="paperSound" class="sfx" src="Paper Folding Sfx.mp3"></audio>
+        <audio id="unlock" class="sfx" src="Opening Door with Key Cropped.mp3"></audio>
+        <audio id="stairsUp" class="sfx" src="Dress Shoes on Wood Stairs.mp3"></audio>
+        <audio id="removeBlanket" class="sfx" src="Remove blanket.mp3"></audio>
+        <audio id="endNoise" class="sfx" src="scary noise escape.mp3"></audio>
+        <audio id="sweeping" class="sfx" src="sweeping webs.mp3"></audio>
+        <audio id="metalClang" class="sfx" src="metal key sound.mp3"></audio>
+        <audio id="scaryAttic" class="sfx" src="horror sound attic monster.mp3"></audio>
+        <audio id="swoosh" class="sfx" src="Swoosh.mp3"></audio>
+        <audio id="drawerOpen" class="sfx" src="drawer open.mp3"></audio>
+        <audio id="rustleDialyma" class="sfx" src="curtain rustle dialyma.mp3"></audio>
+        <audio id="pullCurtain" class="sfx" src="pull back curtain.mp3"></audio>
+        <audio id="atticCreaking" class="sfx" src="atticCreak.mp3"></audio>
+        <audio id="keyClanging" class="sfx" src="keyClangSound.mp3"></audio>
+        <audio id="dialymaLose" class="sfx" src="dialyma lose noise (copy 2).mp3"></audio>
+        <audio id="cursedNoise" class="sfx" src="creepyCurseSound.mp3"></audio>
+    </div>
+    </div>
+
+<!--Spooky Background music-->
+
+ <audio id="homeMusic" volume = "0.5" autoplay  loop>
+   <source src="Frightmare - Jimena Contreras.mp3" type="audio/mpeg">
+</audio> 
+<audio id="spookyBackgroundMusic" loop>
+    <source src="Frightmare - Jimena Contreras.mp3" type="audio/mpeg">
+</audio> 
+
+<audio id="atticMusic" loop>
+    <source src="drizzle to downpour trimmed version.mp3" type="audio/mpeg">
+</audio> 
+
+
+
+<audio id="winMusic"  loop>
+    <source src="Big River - Telecasted.mp3" type="audio/mpeg">
+</audio> 
+
+    
+</main>
+</body>
+
+
+</html>

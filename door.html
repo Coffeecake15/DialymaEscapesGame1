@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{ animation: fadeIn .05s; }
+        @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+        body {
+            
+            background: url(compressedwoodithink.jpg) no-repeat center center fixed;
+			-webkit-background-size: cover;
+			-moz-background-size: cover;
+			-o-background-size: cover;
+			background-size: cover;
+        }
+        </style>
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+    <script src="javascript.js"></script>
+    <main>
+        <div class = "div">
+        <p class="instruct">Enter The Code:</p>
+
+        <input id="finalPW" type="tel" min="4"  max="9999">
+        <button id="enterFinalPW" type='button' onclick="checkAnswer()">ENTER</button>
+        <p id="congrats"></p>
+        <a class = 'arrow' href="room1.html"><</a> 
+      
+    </div>
+    <a id='homeLink'></a>
+    
+</main>
+</body>
+
+
+</html>
